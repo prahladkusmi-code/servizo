@@ -1,0 +1,241 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    text-align: center;
+}
+
+header {
+    background: #000;
+    color: #fff;
+    padding: 20px;
+}
+
+section {
+    background: #fff;
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+li {
+    background: #eee;
+    margin: 10px;
+    padding: 12px;
+    border-radius: 6px;
+}
+
+footer {
+    background: #000;
+    color: #fff;
+    padding: 10px;
+}
+btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 6px;
+}
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+textarea {
+    resize: none;
+    height: 80px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #333;
+}
+* ===== SERVICES ===== */
+.services {
+  padding: 60px 20px;
+  background: #f5f7fb;
+  text-align: center;
+}
+
+.services h2 {
+  font-size: 26px;
+  margin-bottom: 6px;
+}
+
+.services .sub {
+  color: #666;
+  margin-bottom: 25px;
+}
+
+.services-grid {
+  max-width: 1100px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.service-card {
+  background: #fff;
+  padding: 18px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+}
+
+.service-card h3 {
+  color: #1f5fbf;
+  margin-bottom: 6px;
+}
+
+.service-card span {
+  display: inline-block;
+  margin-top: 8px;
+  font-weight: bold;
+}
+/* ===== HERO FIX ===== */
+.hero {
+  background: linear-gradient(135deg, #1f5fbf, #2f7cf0);
+  color: #fff;
+  padding: 90px 20px;
+  text-align: center;
+}
+
+.hero-btn {
+  background: #f5c542;
+  color: #222;
+  padding: 14px 28px;
+  border-radius: 6px;
+  display: inline-block;
+  margin-top: 20px;
+  font-weight: bold;
+  text-decoration: none;
+}
+service-card {
+  background: #ffffff;
+  padding: 22px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: transform 0.2s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-5px);
+}
+#booking {
+  padding: 40px;
+  background: #f8fafc;
+  text-align: center;
+}
+
+#bookingForm {
+  max-width: 400px;
+  margin: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+#bookingForm input,
+#bookingForm select,
+#bookingForm textarea {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+#bookingForm button {
+  background: #1e40af;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#bookingForm button:hover {
+  background: #1e3a8a;
+}
+.footer {
+  background: #0f172a;
+  color: #fff;
+  padding: 40px 20px 20px;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.footer-section {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-section h3,
+.footer-section h4 {
+  margin-bottom: 10px;
+  color: #38bdf8;
+}
+
+.footer-section ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-section ul li {
+  margin-bottom: 6px;
+}
+
+.footer-section ul li a {
+  color: #e5e7eb;
+  text-decoration: none;
+}
+
+.footer-section ul li a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  font-size: 14px;
+  color: #cbd5f5;
+}
+/* 🔴 Empty links / blocks ko hide karo */
+.footer a:empty,
+.footer li:empty,
+.footer div:empty {
+  display: none !important;
+  height: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
